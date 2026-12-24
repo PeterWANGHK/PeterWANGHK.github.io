@@ -5,10 +5,9 @@ permalink: /
 subtitle: MPhil student · Data and Systems Engineering · The University of Hong Kong
 profile:
   align: right
-  image: beethoven-at-sail-lab.png
+  image: beethoven-and-robots.png
   image_circular: false
   more_info: >
-    <div class="caption" style="font-family: Georgia, serif; margin-bottom: 0.75rem;"><em>Beethoven at SAIL Lab</em></div>
     <p>42-14, Hong Kong Plaza</p>
     <p>188 Connaught Road West</p>
     <p>Hong Kong</p>

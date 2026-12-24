@@ -105,7 +105,7 @@ max_width: 1050px
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true
 serve_schema_org: true
-og_image: /assets/img/beethoven-at-sail-lab.png
+og_image: /assets/img/beethoven-and-robots.png
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
 # -----------------------------------------------------------------------------
