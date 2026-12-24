@@ -5,9 +5,10 @@ permalink: /
 subtitle: MPhil student · Data and Systems Engineering · The University of Hong Kong
 profile:
   align: right
-  image: profile.jpeg
+  image: beethoven-at-sail-lab.png
   image_circular: false
   more_info: >
+    <div class="caption" style="font-family: Georgia, serif; margin-bottom: 0.75rem;"><em>Beethoven at SAIL Lab</em></div>
     <p>42-14, Hong Kong Plaza</p>
     <p>188 Connaught Road West</p>
     <p>Hong Kong</p>
@@ -32,7 +33,7 @@ I am **Zian Wang (Peter)** (<span lang="zh-Hant">王梓安</span>; Cantonese: **
 
 Prior to joining HKU, I received the B.Eng. degree (with Honors) in Electronic and Information Engineering from [Department of Electrical and Electronic Engineering](https://www.polyu.edu.hk/eee/?sc_lang=en), The Hong Kong Polytechnic University in 2025, with thesis titled ["Advancing Cooperative Autonomous Navigation in Dynamic Environments with DRL-Optimized SLAM Hyperparameters for Enhanced Map Merging"](https://youtu.be/Ie8hh0jGMl4?si=hccqarMKl35nDsyU), supervised by [Prof. Ivan Ho Wang-Hei](https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/prof-ho-ivan/).
 
-💬 My research philosophy is: pursuing 100% open-source research outputs with reproducibility, credibility, and transparency; looking for real world deployment and potential commercial applications. 
+💬 My research philosophy is: pursuing 100% open-source research outputs with reproducibility, credibility, and transparency; looking for real world deployment and potential commercial applications.
 
 💻 My senior colleagues who work closely with me: [Dr. Zejian Deng](https://scholar.google.com/citations?user=zA_fv-QAAAAJ&hl=zh-CN); [Ms. Yiming Shu](https://github.com/YimingShu-teay); [Ms. Jiahui Xu](https://scholar.google.com/citations?user=MHa9ts4AAAAJ&hl=zh-CN).
 
